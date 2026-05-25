@@ -3,7 +3,12 @@
 A cleaned research-code repository for **Echo-style full-parameter fine-tuning** on LLaMA-series models.
 
 This project focuses on multi-GPU LLM training, Echo-style cross-layer representation injection, answer-only supervised fine-tuning, DeepSpeed/torchrun training, memory analysis, throughput analysis, and troubleshooting for common large-model training issues.
+## Related Paper
 
+This repository is related to the following research work:
+
+**Echo: Training-Time Cross-Layer Representation Injection for Parameter-Efficient Fine-Tuning**  
+arXiv: https://arxiv.org/abs/2605.08177
 ## Highlights
 
 - Full-parameter fine-tuning on LLaMA-series models, tested with LLaMA-3.2-1B-style local models.
